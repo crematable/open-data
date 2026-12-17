@@ -1,0 +1,23 @@
+{
+  "title": "Crema Table open data",
+  "upload_type": "dataset",
+  "description": "<p>Open CC BY 4.0 tables behind Crema Table's guides. Every figure names the page it was read on. The canonical, latest copy of each table lives on its page:</p><ul><li><a href=\"https://crematable.com/espresso-machines/espresso-machine-specs-compared/\">Home espresso machine specs, 13 machines</a></li></ul>",
+  "creators": [
+    {
+      "name": "Crema Table"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "open data",
+    "United States"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://crematable.com/espresso-machines/espresso-machine-specs-compared/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ]
+}
